@@ -827,6 +827,19 @@ html.dg-lock{overflow:hidden}
 .to-top:focus-visible{outline:3px solid #7FC0F5;outline-offset:3px}
 @media (max-width:560px){.to-top{right:14px;bottom:80px;width:44px;height:44px}}
 @media (prefers-reduced-motion:reduce){.to-top{transition:none}}
+
+/* 상담 칸 (첫 페이지와 같게): 남색 카드 (왼쪽 이메일 칸과 같은 계열) */
+.cta-box{position:relative;overflow:hidden;background:linear-gradient(160deg,#13306F 0%,#09173D 62%);border:0;box-shadow:0 30px 70px rgba(9,23,61,.28)}
+.cta-box::before{content:"";position:absolute;top:-160px;right:-140px;width:380px;height:380px;background:radial-gradient(circle,rgba(75,163,227,.32) 0%,rgba(75,163,227,0) 65%);pointer-events:none}
+.cta-box > *{position:relative}
+.cta-box h3,.cta-flow b{color:#fff}
+.cta-eyebrow{color:#7FC0F5}
+.cta-flow{border-top-color:rgba(255,255,255,.14)}
+.cta-flow li{border-bottom-color:rgba(255,255,255,.14)}
+.cta-flow li::before,.cta-flow span,.cta-hours{color:#B4C0D8}
+.cta-box .cta-go{background:#fff;color:#0E1220}
+.cta-box .cta-go:hover{background:#EAF6FF}
+.cta-box :focus-visible{outline-color:#7FC0F5}
 /* 모서리 정리 완료 */
 </style>
 <script>document.documentElement.classList.add('js')</script>
